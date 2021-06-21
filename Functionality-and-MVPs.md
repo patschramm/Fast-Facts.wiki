@@ -1,0 +1,4 @@
+-   [ ]  Clear and concise instructions for Users
+-   [ ]  Give Users a styled choice between restaurants available
+-   [ ]  Select countries to compare between from available data
+-   [ ]  Visualize both the servings per similar menu item (in grams), and the nutritional content of each
