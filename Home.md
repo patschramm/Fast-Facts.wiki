@@ -1,0 +1,13 @@
+Welcome to the Fast Facts wiki!
+===================================
+
+Fast Facts is a web application that seeks to provide data visualizations about how portion size and nutritional values differs between fast food restaurants country to country. It provides and interactive experience that allows users to compare what sort of nutritional rules might be different around the globe, and how it is handled locally.
+
+* * * * *
+
+### Table of Contents:
+
+-   [Background and Overview]
+-   [Functionality and MVP]
+-   [Architecture and Technologies]
+-   [Implementation Timeline]
