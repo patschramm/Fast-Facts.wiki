@@ -10,4 +10,4 @@ Fast Facts is a web application that seeks to provide data visualizations about 
 -   [Background and Overview]
 -   [Functionality and MVP]
 -   [Architecture and Technologies]
--   [Implementation Timeline]
+-   [Implementation Timeline](https://github.com/patschramm/Fast-Facts/wiki/Implementation-Timeline)
