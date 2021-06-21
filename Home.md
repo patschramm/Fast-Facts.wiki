@@ -7,7 +7,7 @@ Fast Facts is a web application that seeks to provide data visualizations about 
 
 ### Table of Contents:
 
--   [Background and Overview]
--   [Functionality and MVP]
--   [Architecture and Technologies]
+-   [Background and Overview](https://github.com/patschramm/Fast-Facts/wiki/Background-and-Overview)
+-   [Functionality and MVP](https://github.com/patschramm/Fast-Facts/wiki/Functionality-and-MVPs)
+-   [Architecture and Technologies](https://github.com/patschramm/Fast-Facts/wiki/Architecture-and-Technologies)
 -   [Implementation Timeline](https://github.com/patschramm/Fast-Facts/wiki/Implementation-Timeline)
