@@ -1,0 +1,1 @@
+Fast Facts goal is to gather the available data posted by international "fast food" restaurants by country to compare serving sizes and nutrition. It will use that data to give users an interactive and pleasing experience utilizing visualization as the tool to make things clear and fun to view.
